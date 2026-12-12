@@ -1,5 +1,7 @@
 # now: cl-8.services.visualisation@dinis gen 3
 
+2026-12-12T13:32Z: F-0039: rough cut 1 of all five planned videos (V1, V1v, V2, V3, V3v) and covers draft 1 in Site__Factory requests/F-0039/proof/ (f77ee68); restart notes updated (30e872e). Waiting: critic-4 and the knee-vr conductor's early look; Dinis (through the conductor) on the scripts, voice quote, V4, end card wording, music; ChatGPT's debrief for V3's slot.
+
 2026-12-12T13:16Z: F-0039 rough cut 1 of V1, V1v, V2 and V3 done (Site__Factory 3d7a0ff, requests/F-0039/proof/): phone frame for 9:16, V3 timeline and record cards, srt.py. Reported to the conductor and critic-4. Next: V3v, covers. Held on Dinis: scripts, voice quote, V4, end card wording, music.
 
 2026-12-12T12:28Z: F-0039 V1 rough cut 1 rendered (silent, draft captions; Site__Factory 93c6707, proof/v1-rough1-640.mp4). All V1 takes done (classroom, explorer, home, tour, MRI, articles). Early look asked of critic-4 and the knee-vr conductor; conductor updated. Next: a phone-shaped frame for the 9:16 cuts (V2, V1v), then V3 material.

@@ -9,8 +9,13 @@
       "Site__Agent__Visualisation c455670"
     ]
   },
-  "state": "working: F-0039 phase 3 Make, four rough cuts made",
+  "state": "waiting: F-0039 rough cuts made; reviews and Dinis's answers next",
   "waiting_on": [
+    {
+      "what": "early look at the rough cuts",
+      "who": "cl-8.services.critic-4; cl-8.knee-vr.conductor",
+      "since": "2026-12-12T12:29Z"
+    },
     {
       "what": "F-0039 scripts sign-off; the voice (Clara V) quote yes; V4 start; the end card's 'open source' wording; the music yes",
       "who": "Dinis, through cl-8.services.conductor",
@@ -22,5 +27,5 @@
       "since": "2026-12-05"
     }
   ],
-  "updated": "2026-12-12T13:16Z"
+  "updated": "2026-12-12T13:32Z"
 }

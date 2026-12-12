@@ -9,13 +9,8 @@
       "Site__Agent__Visualisation c455670"
     ]
   },
-  "state": "waiting: F-0039 rough cuts made; reviews and Dinis's answers next",
+  "state": "holding: F-0039 rough cuts reviewed; waiting on Dinis through the conductor",
   "waiting_on": [
-    {
-      "what": "early look at the rough cuts",
-      "who": "cl-8.services.critic-4; cl-8.knee-vr.conductor",
-      "since": "2026-12-12T12:29Z"
-    },
     {
       "what": "F-0039 scripts sign-off; the voice (Clara V) quote yes; V4 start; the end card's 'open source' wording; the music yes",
       "who": "Dinis, through cl-8.services.conductor",

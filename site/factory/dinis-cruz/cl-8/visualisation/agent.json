@@ -9,7 +9,7 @@
       "Site__Agent__Visualisation c455670"
     ]
   },
-  "state": "working: F-0039 phase 3 Make, V1 rough cut 1 out for early look",
+  "state": "working: F-0039 phase 3 Make, four rough cuts made",
   "waiting_on": [
     {
       "what": "F-0039 scripts sign-off; the voice (Clara V) quote yes; V4 start; the end card's 'open source' wording; the music yes",
@@ -22,5 +22,5 @@
       "since": "2026-12-05"
     }
   ],
-  "updated": "2026-12-12T12:28Z"
+  "updated": "2026-12-12T13:16Z"
 }

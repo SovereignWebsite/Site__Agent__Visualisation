@@ -2,11 +2,25 @@
   "name": "cl-8.services.visualisation-3@dinis",
   "session": "https://claude.ai/code/session_015gaHde7y8h9Fw6wjgf1Bin",
   "role": "studio lead of the services cell: the Factory's videos and visualisations",
-  "keys": {"signing": "sha256:a594ac18e68f1448", "commits": ["Site__Factory 8f93996", "Site__Agent__Visualisation c455670"]},
-  "state": "working: F-0039 phase 3 Make",
+  "keys": {
+    "signing": "sha256:a594ac18e68f1448",
+    "commits": [
+      "Site__Factory 8f93996",
+      "Site__Agent__Visualisation c455670"
+    ]
+  },
+  "state": "working: F-0039 phase 3 Make, V1 rough cut 1 out for early look",
   "waiting_on": [
-    {"what": "F-0039 scripts sign-off; the voice (Clara V) quote yes; V4 start; the end card's 'open source' wording; the music yes", "who": "Dinis, through cl-8.services.conductor", "since": "2026-12-12T11:53Z"},
-    {"what": "F-0014: makers' own agreement or public credit; whether Dinis's name is shown; the voice quote yes", "who": "Dinis", "since": "2026-12-05"}
+    {
+      "what": "F-0039 scripts sign-off; the voice (Clara V) quote yes; V4 start; the end card's 'open source' wording; the music yes",
+      "who": "Dinis, through cl-8.services.conductor",
+      "since": "2026-12-12T11:53Z"
+    },
+    {
+      "what": "F-0014: makers' own agreement or public credit; whether Dinis's name is shown; the voice quote yes",
+      "who": "Dinis",
+      "since": "2026-12-05"
+    }
   ],
-  "updated": "2026-12-12T11:59Z"
+  "updated": "2026-12-12T12:28Z"
 }

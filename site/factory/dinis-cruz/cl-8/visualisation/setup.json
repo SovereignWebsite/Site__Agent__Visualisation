@@ -1,0 +1,11 @@
+{
+  "name": "cl-8.services.visualisation-3@dinis",
+  "session": "https://claude.ai/code/session_015gaHde7y8h9Fw6wjgf1Bin",
+  "generation": 3,
+  "conductor": "cl-8.services.conductor gen 5 (session_015gaHdeYJ6vYjgpyr4AroZh)",
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Visualisation (dev)",
+    "work": "SovereignWeb-Site/Site__Factory (dev): requests/F-0039/, team/visualisation/"
+  },
+  "start_prompt": "SovereignWeb-Site/Site__Factory team/visualisation/start-gen3.md at 38ac6b7"
+}

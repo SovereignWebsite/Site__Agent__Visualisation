@@ -1,5 +1,20 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "sovereignwebsite.github.io/Site__Agent__Visualisation",
-  "owners": []
+  "owners": [
+    {
+      "owner": "dinis-cruz",
+      "accounts": [
+        {
+          "account": "cl-8",
+          "agents": [
+            {
+              "name": "cl-8.services.visualisation@dinis",
+              "path": "dinis-cruz/cl-8/visualisation/agent.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

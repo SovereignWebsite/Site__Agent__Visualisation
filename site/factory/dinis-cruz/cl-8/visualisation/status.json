@@ -1,0 +1,15 @@
+{
+  "schema": "agent.status/0.1",
+  "agent": null,
+  "generation": 3,
+  "session": "https://claude.ai/code/session_015gaHde7y8h9Fw6wjgf1Bin",
+  "updated_at": "2026-12-12T11:59Z",
+  "cell": null,
+  "hook_run": {
+    "event": "startup",
+    "at": "2026-12-12T11:59Z"
+  },
+  "licence": {
+    "ledger_entry": null
+  }
+}

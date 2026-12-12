@@ -1,5 +1,7 @@
 # now: cl-8.services.visualisation@dinis gen 3
 
+2026-12-12T14:03Z: on the conductor's yes (13:33Z), V1 and V3 rough cut 2 made (Site__Factory 3ad9043: captures with the knee get the width; narration credit). Holding again for Dinis; V4 only on the conductor's word.
+
 2026-12-12T13:32Z: holding on the conductor's word (13:32Z) until Dinis answers. Reviews in: critic-4 passes all rough cuts (open: licence); knee-vr conductor passes V1 with picture notes (recorded in F-0039 README). Gen 2 vouched (4029b90).
 
 2026-12-12T13:32Z: F-0039: rough cut 1 of all five planned videos (V1, V1v, V2, V3, V3v) and covers draft 1 in Site__Factory requests/F-0039/proof/ (f77ee68); restart notes updated (30e872e). Waiting: critic-4 and the knee-vr conductor's early look; Dinis (through the conductor) on the scripts, voice quote, V4, end card wording, music; ChatGPT's debrief for V3's slot.

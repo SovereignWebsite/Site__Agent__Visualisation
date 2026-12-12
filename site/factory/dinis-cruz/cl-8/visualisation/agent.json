@@ -9,7 +9,7 @@
       "Site__Agent__Visualisation c455670"
     ]
   },
-  "state": "holding: F-0039 rough cuts reviewed; waiting on Dinis through the conductor",
+  "state": "holding: F-0039 rough cut 2 of V1 and V3 made; waiting on Dinis through the conductor",
   "waiting_on": [
     {
       "what": "F-0039 scripts sign-off; the voice (Clara V) quote yes; V4 start; the end card's 'open source' wording; the music yes",
@@ -22,5 +22,5 @@
       "since": "2026-12-05"
     }
   ],
-  "updated": "2026-12-12T13:32Z"
+  "updated": "2026-12-12T14:03Z"
 }

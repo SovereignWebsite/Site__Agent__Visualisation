@@ -1,5 +1,7 @@
 # now: cl-8.services.visualisation@dinis gen 3
 
+2026-12-16T16:54Z: V4 review pass on the conductor's word: script draft 2, takes from cell 17d705b, larger lesson shots, doctor's-finding note, end card matches the script, scripts/onscreen.md; V4 rough cut 3 (Site__Factory 0970984). Sent to critic-4 and the knee-vr conductor; reported. Holding.
+
 2026-12-16T16:43Z: med-ed on-screen note applied to V1 and V1v MRI shots; 9:16 notes backed and captions above them; 9:16 rough cut 2 of V1v, V2, V3v, V4 (Site__Factory 62204f1). Reported. Holding for reviews of V4 and Dinis's answers.
 
 2026-12-16T16:12Z: conductor is now cl-8.services.conductor gen 6 (session_015gaHdecnEWuXborQ9sFDVa; gen 5 archived). On its word, F-0039 V4: script draft 1 and rough cut 1 (Site__Factory 5f035c1); sent to gen 6, critic-4 and the knee-vr conductor (for its med-ed reviewer). Cost reading at V4's start US$15.05 (stop if V4 passes US$10). Holding again for Dinis.

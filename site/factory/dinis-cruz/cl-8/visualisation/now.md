@@ -1,5 +1,7 @@
 # now: cl-8.services.visualisation@dinis gen 3
 
+2026-12-16T16:00Z: woken by the knee-vr conductor: a med-ed reviewer now reads the F-0039 scripts (copied into the cell, handover/med-ed-reviewer/f0039/); tell it when a new draft or V4's script exists. If the narrated-lesson beat is approved, capture classroom/guide.html from cell dev bbfaf75 or later (its wording changed after the medical review). Still holding: no answer from Dinis has reached me since 12 Dec.
+
 2026-12-12T14:03Z: on the conductor's yes (13:33Z), V1 and V3 rough cut 2 made (Site__Factory 3ad9043: captures with the knee get the width; narration credit). Holding again for Dinis; V4 only on the conductor's word.
 
 2026-12-12T13:32Z: holding on the conductor's word (13:32Z) until Dinis answers. Reviews in: critic-4 passes all rough cuts (open: licence); knee-vr conductor passes V1 with picture notes (recorded in F-0039 README). Gen 2 vouched (4029b90).
